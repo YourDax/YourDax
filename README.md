@@ -12,6 +12,7 @@
 
 | Проект | Что делает | Стек |
 | --- | --- | --- |
-| **[CareerBot](https://github.com/YourDax/CareerBot)** | Собирает вакансии из нескольких источников, ведёт трекер откликов и напоминает о статусах. | Python · Telegram · Vercel |
-| **[TerraGenerating](https://github.com/YourDax/GodotTerrainGenerator)** | Генерирует ландшафт процедурно или по реальным координатам. Экспортирует сцены в glTF/GLB для Blender. | C# · Godot 4 · GDScript |
-| **[На углу](https://github.com/YourDax/market-ladder)** | Браузерная игра про развитие магазина. Моделирует кассу, остатки и спрос для каждой точки. | JavaScript · Node.js |
+| **[OplatyCRM](https://github.com/YourDax/OplatyCRM)** | Приложение для Windows, которое сверяет оплаты по школам и классам и выгружает сводку в Excel. | Python · Excel · amoCRM |
+| **[meiiijas-finance](https://github.com/YourDax/meiiijas-finance)** | Telegram-бот для учёта доходов и расходов. Строит план месяца, показывает кассовые разрывы и рассчитывает дневной бюджет. | JavaScript · Telegram · Redis |
+| **[amoCRMorders](https://github.com/YourDax/amoCRMorders)** | Приложение для Windows, которое создаёт сделки в amoCRM из Excel-отчёта по мероприятию. | Python · Excel · amoCRM |
+| **[GodotTerrainGenerator](https://github.com/YourDax/GodotTerrainGenerator)** | Плагин, который генерирует ландшафт процедурно или по реальным координатам и экспортирует сцены в glTF/GLB для Blender. | C# · Godot 4 · GDScript |
